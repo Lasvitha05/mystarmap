@@ -210,11 +210,11 @@ export default function CosmicBirthMap() {
             WebkitBackgroundClip:"text",WebkitTextFillColor:"transparent",
             marginBottom:20,
           }}>
-            The Night<br/>You Were Born
+            Date The Sky
           </h1>
           <p style={{color:"rgba(185,175,255,0.42)",fontSize:"1.05rem",lineHeight:1.85,letterSpacing:"0.03em"}}>
             Enter your birth details and the city where you were born.<br/>
-            We reconstruct the exact sky that watched over you.
+            We reconstruct the exact sky that watched over you when you were born.
           </p>
         </div>
 
